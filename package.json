@@ -1,0 +1,25 @@
+{
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"test": "vitest",
+		"coverage": "vitest run --coverage"
+	},
+	"dependencies": {
+		"@tailwindcss/vite": "^4.3.0",
+		"preact": "^10.26.9",
+		"preact-iso": "^2.12.0",
+		"tailwindcss": "^4.3.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.15",
+		"@catppuccin/tailwindcss": "^1.0.0",
+		"@preact/preset-vite": "^2.10.5",
+		"typescript": "^6.0.3",
+		"vite": "^8.0.14",
+		"vitest": "^4.1.7"
+	}
+}
